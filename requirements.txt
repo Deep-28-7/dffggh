@@ -1,5 +1,6 @@
 pyrogram==2.0.106
 tgcrypto==1.2.5
-motor==3.5.1
+motor==3.6.0
+pymongo==4.9.1
 qrcode[pil]==7.4.2
 python-dotenv==1.0.1
