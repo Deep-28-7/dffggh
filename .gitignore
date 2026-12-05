@@ -1,0 +1,6 @@
+.env
+*.db
+qr_*.png
+thumbs/
+__pycache__/
+*.session
